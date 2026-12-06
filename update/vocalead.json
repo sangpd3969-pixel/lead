@@ -1,0 +1,13 @@
+{
+ "app": "vocalead",
+ "version": "0.68.4",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.06-test3/LeadScore_Vocalead_update_0.68.4.zip",
+ "sha256": "c16fcc56f29eab0a1ac070763d7e4004648ca5751c9bcbfaa34a02e66a7a6a70",
+ "size": 26139742,
+ "released": "2026-12-06",
+ "notes": {
+  "ko": "- 프로그램 안에서 [지금 업데이트] 버튼 하나로 업데이트\n- Vocalead와 Pianolead를 하나의 계정으로 함께 사용 (한쪽에서 로그인하면 다른 쪽도 로그인)",
+  "en": "- One-click [Update now] inside the program\n- Vocalead and Pianolead share one account (sign in once for both)",
+  "ja": "- プログラム内の［今すぐアップデート］ボタンひとつでアップデート\n- VocaleadとPianoleadを1つのアカウントで利用（片方でログインするともう片方も）"
+ }
+}
