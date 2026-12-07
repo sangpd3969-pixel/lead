@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.35.2",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.06-test3/LeadScore_Pianolead_update_0.35.2.zip",
- "sha256": "a6fd5770633d3dcced4d31455b59fce57f0fcd65f85f5a461914ae894a8ac72e",
- "size": 14331256,
- "released": "2026-12-06",
+ "version": "0.35.3",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.07-test4/LeadScore_Pianolead_update_0.35.3.zip",
+ "sha256": "af141bb8a9df8c7c61967e266d04f233baf96f59930df78229415695361e4d73",
+ "size": 14448670,
+ "released": "2026-12-07",
  "notes": {
-  "ko": "- 프로그램 안에서 [지금 업데이트] 버튼 하나로 업데이트\n- Vocalead와 Pianolead를 하나의 계정으로 함께 사용 (한쪽에서 로그인하면 다른 쪽도 로그인)",
-  "en": "- One-click [Update now] inside the program\n- Vocalead and Pianolead share one account (sign in once for both)",
-  "ja": "- プログラム内の［今すぐアップデート］ボタンひとつでアップデート\n- VocaleadとPianoleadを1つのアカウントで利用（片方でログインするともう片方も）"
+  "ko": "- 분석 화면 표시 오류가 나면 오류 보고에 기록되도록 개선\n- 내부 정리 (Vocalead와 학습 자료 분리)",
+  "en": "- Analysis screen display errors are now saved in the error report\n- Internal cleanup (learning data separated from Vocalead)",
+  "ja": "- 分析画面の表示エラーをエラーレポートに記録するよう改善\n- 内部の整理（Vocaleadと学習データを分離）"
  }
 }
