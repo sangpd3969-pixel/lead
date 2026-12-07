@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.69.5",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.07-test4/LeadScore_Vocalead_update_0.69.5.zip",
- "sha256": "7f411c53c6bbba396b2ae679ce1ccb10e85c912743b546000787c87b78695a11",
- "size": 26268322,
+ "version": "0.70.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.07-test5/LeadScore_Vocalead_update_0.70.0.zip",
+ "sha256": "25a27e79e2785d8f1dab667ebc013a1723b1317d481013c6c0c8338778e2db5d",
+ "size": 26274939,
  "released": "2026-12-07",
  "notes": {
-  "ko": "- 화음 겹쳐 쓰기: 멜로디 음표에 3도 위·아래 등 화음 음을 더하면 한 기둥 화음으로 표기 (음표 오른쪽 클릭, 피아노롤 '겹쳐 찍기', Ctrl+위아래 끌기)\n- 분석 설정에 '성부' 추가: 2성부를 고르면 듀엣·화음을 두 번째 성부로 자동 기록\n- Ctrl+끌기로 음표 복사 (악보·피아노롤, 여러 음표도)\n- 악보에서 마디·음표·코드 클릭이 더 정확해짐, 오른쪽 클릭 '음 높이 옮기기'로 옥타브 이동\n- 화면 오류 몇 가지 수정",
-  "en": "- Stacked harmony notes: add a 3rd above/below or chord tones to melody notes, shown as chords on one stem (right-click a note, 'Stack' tool in piano roll, Ctrl+drag up/down)\n- New 'Voices' option in analysis settings: choose 2 voices to record duet harmony as a second voice\n- Ctrl+drag copies notes (score and piano roll, multiple notes too)\n- More accurate clicking on bars, notes and chords; octave moves from the right-click 'Move pitch' row\n- Several display fixes",
-  "ja": "- ハーモニーの重ね書き：メロディの音に3度上・下などの和音の音を加えると、同じ符幹の和音として表記（音符を右クリック、ピアノロールの「重ねて入力」、Ctrl+上下ドラッグ）\n- 分析設定に「声部」を追加：2声部を選ぶとデュエット・ハーモニーを第2声部として自動記録\n- Ctrl+ドラッグで音符をコピー（楽譜・ピアノロール、複数の音符も）\n- 楽譜で小節・音符・コードのクリックがより正確に、右クリック「音の高さを移動」でオクターブ移動\n- 表示の不具合をいくつか修正"
+  "ko": "- 테스터 기능: ✓ 완료한 곡의 학습자료(음표·박자 정보, 음원·가사 없음)를 개발자에게 자동으로 보내 정확도 학습에 씁니다\n- 문의하기에 '후기' 종류 추가\n- 이용이 중지된 계정은 '이용 중지' 안내가 표시됩니다\n- 개인정보 처리방침·소개 문구를 실제 동작에 맞게 고침",
+  "en": "- Tester feature: songs you mark ✓ Done automatically send their learning data (notes and beats only — no audio or lyric text) to the developer for accuracy training\n- New 'Review' type in Contact us\n- Suspended accounts now see a suspension notice\n- Privacy policy and intro text updated to match how the program works",
+  "ja": "- テスター機能：✓ 完了にした曲の学習データ（音符・拍の情報のみ — 音源・歌詞の文字は含みません）を、精度向上の学習のため開発者に自動で送ります\n- お問い合わせに「レビュー」の種類を追加\n- 利用停止中のアカウントには利用停止のお知らせが表示されます\n- プライバシーポリシーと紹介文を実際の動作に合わせて修正"
  }
 }
