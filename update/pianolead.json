@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.36.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.07-test5/LeadScore_Pianolead_update_0.36.0.zip",
- "sha256": "6fc3c2ca18a72c765b1f6f3db275e10296b4d4ff2755afbf0502730012752d2a",
- "size": 14454593,
- "released": "2026-12-07",
+ "version": "0.37.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test6/LeadScore_Pianolead_update_0.37.0.zip",
+ "sha256": "4336fe37142d2326a220f36f28b9739313e3fd0fbb1677d168c4845d2d5384a5",
+ "size": 14451100,
+ "released": "2026-12-10",
  "notes": {
-  "ko": "- 테스터 기능: ✓ 완료한 곡의 학습자료(음표·박자 정보, 음원·가사 없음)를 개발자에게 자동으로 보내 정확도 학습에 씁니다\n- 문의하기에 '후기' 종류 추가\n- 이용이 중지된 계정은 '이용 중지' 안내가 표시됩니다\n- 개인정보 처리방침·소개 문구를 실제 동작에 맞게 고침",
-  "en": "- Tester feature: songs you mark ✓ Done automatically send their learning data (notes and beats only — no audio or lyric text) to the developer for accuracy training\n- New 'Review' type in Contact us\n- Suspended accounts now see a suspension notice\n- Privacy policy and intro text updated to match how the program works",
-  "ja": "- テスター機能：✓ 完了にした曲の学習データ（音符・拍の情報のみ — 音源・歌詞の文字は含みません）を、精度向上の学習のため開発者に自動で送ります\n- お問い合わせに「レビュー」の種類を追加\n- 利用停止中のアカウントには利用停止のお知らせが表示されます\n- プライバシーポリシーと紹介文を実際の動作に合わせて修正"
+  "ko": "- 분석 중에 [분석 취소] 버튼으로 멈출 수 있습니다 (분석 콘솔 오른쪽 위·홈의 진행 칸)\n- 취소하면 넣어 둔 음원·스템·PDF·MIDI·가사·설정이 그대로 되돌아옵니다\n- 휴대폰 녹음 파일(m4a·aac·3gp·amr 등)도 음원으로 넣어 분석할 수 있습니다\n- 코드 인식 학습 모델을 최신으로 바꿨습니다 (새로 설치할 때)",
+  "en": "- You can stop an analysis with the [Cancel analysis] button (top right of the analysis console, or the progress card on Home)\n- When you cancel, the audio, stems, PDF, MIDI, lyrics and settings you entered are put back as they were\n- Phone recordings (m4a, aac, 3gp, amr, etc.) can now be added as audio and analyzed\n- Updated the chord recognition model (for new installs)",
+  "ja": "- 分析中に［分析をキャンセル］ボタンで止められます（分析コンソールの右上・ホームの進行欄）\n- キャンセルすると、入れておいた音源・ステム・PDF・MIDI・歌詞・設定がそのまま戻ります\n- スマホの録音ファイル（m4a・aac・3gp・amrなど）も音源として入れて分析できます\n- コード認識の学習モデルを最新に更新しました（新規インストール時）"
  }
 }
