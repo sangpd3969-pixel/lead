@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.39.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test8/LeadScore_Pianolead_update_0.39.0.zip",
- "sha256": "7e82053560e585adfa970e6cb17bc1717a354f69665b2988014827bd421bd70b",
- "size": 14467242,
+ "version": "0.40.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test9/LeadScore_Pianolead_update_0.40.0.zip",
+ "sha256": "4cf2dcf7694d80678b444e89906f930071b79cc60878f76594480ce525274d18",
+ "size": 14471569,
  "released": "2026-12-10",
  "notes": {
-  "ko": "분석 방식 고르기: 기본 분석·빠른 분석(그래픽카드 없는 컴퓨터용)과 이 컴퓨터 기준 예상 시간을 보여 줍니다(Vocalead). 분석이 끝나면 분석 기록(로그·걸린 시간·컴퓨터 사양)을 개발자에게 보냅니다. 새 버전은 '지금 업데이트'로 받습니다.",
-  "en": "Choose the analysis mode: standard or fast (for computers without a graphics card), with an estimated time for this computer (Vocalead). After each analysis, an analysis record (log, time taken, computer specs) is sent to the developer. New versions install with 'Update now'.",
-  "ja": "解析方式の選択：標準解析・高速解析（グラフィックカードのないパソコン向け）と、このパソコンでの予想時間を表示します（Vocalead）。解析が終わると解析記録（ログ・かかった時間・パソコンの仕様）を開発者に送ります。新しいバージョンは「今すぐ更新」で入れられます。"
+  "ko": "분석 방식 고르기(기본 분석·빠른 분석)와 이 컴퓨터 기준 예상 시간을 Pianolead에도 넣었습니다. 빠른 분석은 노래 부분만 가볍게 하고 피아노 음 찾기는 같습니다.",
+  "en": "Pianolead now also lets you choose the analysis mode (standard or fast) with an estimated time for this computer. Fast analysis lightens only the vocal part; piano note detection is unchanged.",
+  "ja": "Pianolead にも解析方式の選択（標準・高速）と、このパソコンでの予想時間を入れました。高速解析は歌の部分だけを軽くし、ピアノの音検出は同じです。"
  }
 }
