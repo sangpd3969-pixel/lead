@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.71.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test6/LeadScore_Vocalead_update_0.71.0.zip",
- "sha256": "f3c1b969e999f5058525e05dc9149915201ea6eb6d1291842de05aac6b151215",
- "size": 26271640,
+ "version": "0.72.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test7/LeadScore_Vocalead_update_0.72.0.zip",
+ "sha256": "cee65c3903d9cca97f422a60b618bca57ef2f76d874220e09f7985165c80a158",
+ "size": 26286520,
  "released": "2026-12-10",
  "notes": {
-  "ko": "- 분석 중에 [분석 취소] 버튼으로 멈출 수 있습니다 (분석 콘솔 오른쪽 위·홈의 진행 칸)\n- 취소하면 넣어 둔 음원·스템·PDF·MIDI·가사·설정이 그대로 되돌아옵니다\n- 휴대폰 녹음 파일(m4a·aac·3gp·amr 등)도 음원으로 넣어 분석할 수 있습니다\n- 코드 인식 학습 모델을 최신으로 바꿨습니다 (새로 설치할 때)",
-  "en": "- You can stop an analysis with the [Cancel analysis] button (top right of the analysis console, or the progress card on Home)\n- When you cancel, the audio, stems, PDF, MIDI, lyrics and settings you entered are put back as they were\n- Phone recordings (m4a, aac, 3gp, amr, etc.) can now be added as audio and analyzed\n- Updated the chord recognition model (for new installs)",
-  "ja": "- 分析中に［分析をキャンセル］ボタンで止められます（分析コンソールの右上・ホームの進行欄）\n- キャンセルすると、入れておいた音源・ステム・PDF・MIDI・歌詞・設定がそのまま戻ります\n- スマホの録音ファイル（m4a・aac・3gp・amrなど）も音源として入れて分析できます\n- コード認識の学習モデルを最新に更新しました（新規インストール時）"
+  "ko": "마디·박 학습 준비: 완료한 곡의 학습자료에 마디·박 수치를 함께 보내, 마디 나누기 정확도를 높이는 학습에 씁니다.",
+  "en": "Bar/beat learning: learning data from completed songs now includes bar and beat measurements, used to improve bar detection.",
+  "ja": "小節・拍の学習：完了した曲の学習資料に小節・拍の数値も含め、小節分けの精度向上に使います。"
  }
 }
