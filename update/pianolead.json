@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.38.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test7/LeadScore_Pianolead_update_0.38.0.zip",
- "sha256": "e1fa7eed0240ebe3711848deb8adb660cfaba630358d7e9552b932ee5f80259d",
- "size": 14459455,
+ "version": "0.39.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test8/LeadScore_Pianolead_update_0.39.0.zip",
+ "sha256": "7e82053560e585adfa970e6cb17bc1717a354f69665b2988014827bd421bd70b",
+ "size": 14467242,
  "released": "2026-12-10",
  "notes": {
-  "ko": "마디·박 학습 준비: 완료한 곡의 학습자료에 마디·박 수치를 함께 보내, 마디 나누기 정확도를 높이는 학습에 씁니다.",
-  "en": "Bar/beat learning: learning data from completed songs now includes bar and beat measurements, used to improve bar detection.",
-  "ja": "小節・拍の学習：完了した曲の学習資料に小節・拍の数値も含め、小節分けの精度向上に使います。"
+  "ko": "분석 방식 고르기: 기본 분석·빠른 분석(그래픽카드 없는 컴퓨터용)과 이 컴퓨터 기준 예상 시간을 보여 줍니다(Vocalead). 분석이 끝나면 분석 기록(로그·걸린 시간·컴퓨터 사양)을 개발자에게 보냅니다. 새 버전은 '지금 업데이트'로 받습니다.",
+  "en": "Choose the analysis mode: standard or fast (for computers without a graphics card), with an estimated time for this computer (Vocalead). After each analysis, an analysis record (log, time taken, computer specs) is sent to the developer. New versions install with 'Update now'.",
+  "ja": "解析方式の選択：標準解析・高速解析（グラフィックカードのないパソコン向け）と、このパソコンでの予想時間を表示します（Vocalead）。解析が終わると解析記録（ログ・かかった時間・パソコンの仕様）を開発者に送ります。新しいバージョンは「今すぐ更新」で入れられます。"
  }
 }
