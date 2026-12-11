@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.44.1",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test14/LeadScore_Pianolead_update_0.44.1.zip",
- "sha256": "36defd7f350e567c8a62dd8807b02752a8f011d3dcea0f2a398cb14c01ec7d30",
- "size": 14499913,
+ "version": "0.44.2",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test15/LeadScore_Pianolead_update_0.44.2.zip",
+ "sha256": "eeccea5bbd99caf9ec4305c3e4fed595feac41b6b3c6eb9b9eab5d3796bf1cc4",
+ "size": 14503161,
  "released": "2026-12-11",
  "notes": {
-  "ko": "긴 곡에서 피아노 롤이 훨씬 가볍게 움직이고, 같은 악보를 다시 열 때 더 빨리 열립니다. 셋잇단 음을 끌 때 나오는 안내 숫자를 정리했고, 영어·일본어 화면에서 빠진 번역을 채웠습니다.",
-  "en": "The piano roll is much lighter on long pieces, and reopening a score is faster. Cleaned up the numbers shown when dragging triplet notes and filled in missing English/Japanese translations.",
-  "ja": "長い曲でピアノロールがずっと軽く動き、同じ楽譜を開き直すのが速くなりました。3連符をドラッグするときの表示の数字を整え、英語・日本語画面の抜けていた翻訳を補いました。"
+  "ko": "마디 나누기가 노래 프레이즈와 곡 안 반복을 함께 보고, 중간에 갔다가 돌아오는 조바꿈도 찾습니다. 보컬 스템 칸을 없앴습니다(원곡에서 직접 분리하는 쪽이 더 정확). Vocalead 음원 입력 화면 좌우 균형을 맞췄습니다.",
+  "en": "Bar splitting now also uses sung phrases and repeated sections, and key changes that go and come back are detected. The vocal stem slot was removed (separating from the original was more accurate). Balanced the Vocalead input screen layout.",
+  "ja": "小節分けが歌のフレーズと曲中の繰り返しも見るようになり、途中で転調して戻る箇所も見つけます。ボーカルステム欄を削除しました（原曲から直接分離する方が正確）。Vocaleadの音源入力画面の左右バランスを整えました。"
  }
 }

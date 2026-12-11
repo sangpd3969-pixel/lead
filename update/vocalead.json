@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.74.3",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test14/LeadScore_Vocalead_update_0.74.3.zip",
- "sha256": "a0a76c2a14a7e544898f326c45df14cc93fb9239bba9989776f9100e69b93b18",
- "size": 26326080,
+ "version": "0.75.3",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test15/LeadScore_Vocalead_update_0.75.3.zip",
+ "sha256": "96ec50ea16b4620933314e52d9e0e8f17c35484779c8d2667f9e983ead30a100",
+ "size": 26327922,
  "released": "2026-12-11",
  "notes": {
-  "ko": "영어·일본어 화면에서 빠지거나 깨져 보이던 번역(성부 선택, 조표 없음, 쉬운 코드 목록, 사용법 문장 등)을 고쳤습니다.",
-  "en": "Fixed missing or garbled English/Japanese text (voice options, no key signature, easy-chord list, help sentences and more).",
-  "ja": "英語・日本語画面で抜けたり崩れて見えた翻訳（声部の選択、調号なし、簡単コード一覧、使い方の文など）を直しました。"
+  "ko": "마디 나누기가 노래 프레이즈와 곡 안 반복을 함께 보고, 중간에 갔다가 돌아오는 조바꿈도 찾습니다. 보컬 스템 칸을 없앴습니다(원곡에서 직접 분리하는 쪽이 더 정확). Vocalead 음원 입력 화면 좌우 균형을 맞췄습니다.",
+  "en": "Bar splitting now also uses sung phrases and repeated sections, and key changes that go and come back are detected. The vocal stem slot was removed (separating from the original was more accurate). Balanced the Vocalead input screen layout.",
+  "ja": "小節分けが歌のフレーズと曲中の繰り返しも見るようになり、途中で転調して戻る箇所も見つけます。ボーカルステム欄を削除しました（原曲から直接分離する方が正確）。Vocaleadの音源入力画面の左右バランスを整えました。"
  }
 }
