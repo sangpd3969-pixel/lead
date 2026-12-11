@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.43.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.11-test11/LeadScore_Pianolead_update_0.43.0.zip",
- "sha256": "5276a9134e49d612e3ee150ad16239adb43a80bb4bce4d425a59942ccec40681",
- "size": 14483073,
+ "version": "0.43.2",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.11-test12/LeadScore_Pianolead_update_0.43.2.zip",
+ "sha256": "a5a6df2b389c02d632adf462911c655db6efa6a9fea582e7be4f0cd14b92dc29",
+ "size": 14483397,
  "released": "2026-12-11",
  "notes": {
-  "ko": "피아노 롤 아래·오른쪽 막대 양 끝을 끌어 확대·축소할 수 있습니다(휠 없는 마우스용). 영어·일본어 화면의 피아노 롤 안내를 번역했습니다. Pianolead: 새 마디로 잘못 나뉜 늘어난 화음을 앞 마디 끝 늘임표로 접는 기능을 넣었습니다. 테스터판은 로그인할 때 컴퓨터 사양을 함께 보냅니다.",
-  "en": "Drag the ends of the piano roll's bottom/right scroll bars to zoom (for mice without a wheel). Translated the piano roll guidance in English and Japanese. Pianolead: added folding a held chord that was split into a new bar into a fermata at the end of the previous bar. The tester edition now sends this computer's specs at login.",
-  "ja": "ピアノロールの下・右のスクロールバーの両端をドラッグして拡大・縮小できるようにしました（ホイールのないマウス向け）。英語・日本語画面のピアノロールの案内を翻訳しました。Pianolead：新しい小節に分かれてしまった伸ばした和音を、前の小節の終わりのフェルマータにまとめる機能を追加しました。テスター版はログイン時にパソコンの仕様も送ります。"
+  "ko": "음원 칸을 눌러 고르거나 칸 위에 끌어다 놓으면 그 칸에 그대로 들어가게 고쳤습니다. Pianolead: 보컬 스템을 넣으면 노래 멜로디·가사가 빠지고 피아노 악보만 나오던 문제를 고쳤습니다.",
+  "en": "Fixed audio files going into the wrong slot: a file now goes into the slot you click or drop it on. Pianolead: fixed the melody and lyrics being left out (piano-only score) when a vocal stem was added.",
+  "ja": "音源の欄をクリックして選ぶ・欄の上にドロップすると、その欄にそのまま入るように直しました。Pianolead：ボーカルステムを入れるとメロディー・歌詞が抜けてピアノ譜だけになる問題を直しました。"
  }
 }
