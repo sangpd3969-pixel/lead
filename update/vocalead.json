@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.74.1",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.11-test12/LeadScore_Vocalead_update_0.74.1.zip",
- "sha256": "63fbd961b66ca4cf295bdf94038f542f17103295e4f18c82a86bdcdc209420b3",
- "size": 26309430,
+ "version": "0.74.2",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test13/LeadScore_Vocalead_update_0.74.2.zip",
+ "sha256": "90966b6b290ea66fd56108b8d421926f227110e3564923c8bc429d04bc5eb634",
+ "size": 26321859,
  "released": "2026-12-11",
  "notes": {
-  "ko": "음원 칸을 눌러 고르거나 칸 위에 끌어다 놓으면 그 칸에 그대로 들어가게 고쳤습니다 (전체 음원이 보컬 스템으로, 피아노 스템이 전체 음원으로 들어가던 문제).",
-  "en": "Fixed audio files going into the wrong slot: a file now goes into the slot you click or drop it on (a full mix was going into the vocal stem slot, a piano stem into the full mix slot).",
-  "ja": "音源の欄をクリックして選ぶ・欄の上にドロップすると、その欄にそのまま入るように直しました（全体の音源がボーカルステムに、ピアノステムが全体の音源に入ってしまう問題）。"
+  "ko": "화면 안내 글과 영어·일본어 번역을 다듬었습니다.",
+  "en": "Polished on-screen guidance text and English/Japanese translations.",
+  "ja": "画面の案内文と英語・日本語の翻訳を整えました。"
  }
 }
