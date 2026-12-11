@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.44.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test13/LeadScore_Pianolead_update_0.44.0.zip",
- "sha256": "131f1c0ae29cad99d7b3facf89226e279a9e3bebf7ba6dc6699b122c6ed939fd",
- "size": 14494889,
+ "version": "0.44.1",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test14/LeadScore_Pianolead_update_0.44.1.zip",
+ "sha256": "36defd7f350e567c8a62dd8807b02752a8f011d3dcea0f2a398cb14c01ec7d30",
+ "size": 14499913,
  "released": "2026-12-11",
  "notes": {
-  "ko": "피아노 전문 채보 프로그램으로 바뀌었습니다. 보컬 스템·가사·노래 분석을 빼서 더 가볍고 정확하게 피아노만 분석합니다. 악보에 노래 단이 있으면 피아노 큰보표만 남기고, 분석 단계는 5칸으로 보입니다. 노래(보컬) 채보는 Vocalead에서 하세요.",
-  "en": "Pianolead is now dedicated to piano transcription. Vocal stems, lyrics and vocal analysis were removed, so analysis is lighter and more accurate for piano. Vocal staves in scores are left out and only the piano grand staff is kept; the analysis shows 5 stages. Use Vocalead for vocal transcription.",
-  "ja": "ピアノ専門の採譜プログラムになりました。ボーカルステム・歌詞・歌の解析を外し、ピアノだけをより軽く正確に解析します。楽譜に歌の段があればピアノ大譜表だけを残し、解析段階は5つで表示されます。歌（ボーカル）の採譜はVocaleadで行ってください。"
+  "ko": "긴 곡에서 피아노 롤이 훨씬 가볍게 움직이고, 같은 악보를 다시 열 때 더 빨리 열립니다. 셋잇단 음을 끌 때 나오는 안내 숫자를 정리했고, 영어·일본어 화면에서 빠진 번역을 채웠습니다.",
+  "en": "The piano roll is much lighter on long pieces, and reopening a score is faster. Cleaned up the numbers shown when dragging triplet notes and filled in missing English/Japanese translations.",
+  "ja": "長い曲でピアノロールがずっと軽く動き、同じ楽譜を開き直すのが速くなりました。3連符をドラッグするときの表示の数字を整え、英語・日本語画面の抜けていた翻訳を補いました。"
  }
 }

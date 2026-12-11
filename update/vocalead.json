@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.74.2",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test13/LeadScore_Vocalead_update_0.74.2.zip",
- "sha256": "90966b6b290ea66fd56108b8d421926f227110e3564923c8bc429d04bc5eb634",
- "size": 26321859,
+ "version": "0.74.3",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test14/LeadScore_Vocalead_update_0.74.3.zip",
+ "sha256": "a0a76c2a14a7e544898f326c45df14cc93fb9239bba9989776f9100e69b93b18",
+ "size": 26326080,
  "released": "2026-12-11",
  "notes": {
-  "ko": "화면 안내 글과 영어·일본어 번역을 다듬었습니다.",
-  "en": "Polished on-screen guidance text and English/Japanese translations.",
-  "ja": "画面の案内文と英語・日本語の翻訳を整えました。"
+  "ko": "영어·일본어 화면에서 빠지거나 깨져 보이던 번역(성부 선택, 조표 없음, 쉬운 코드 목록, 사용법 문장 등)을 고쳤습니다.",
+  "en": "Fixed missing or garbled English/Japanese text (voice options, no key signature, easy-chord list, help sentences and more).",
+  "ja": "英語・日本語画面で抜けたり崩れて見えた翻訳（声部の選択、調号なし、簡単コード一覧、使い方の文など）を直しました。"
  }
 }
