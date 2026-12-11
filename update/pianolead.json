@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.41.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test10/LeadScore_Pianolead_update_0.41.0.zip",
- "sha256": "dc17ceb5acc3d896c8d084a3086f4187ea8bf517efed2439469b2396e14817fc",
- "size": 14475884,
- "released": "2026-12-10",
+ "version": "0.43.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.11-test11/LeadScore_Pianolead_update_0.43.0.zip",
+ "sha256": "5276a9134e49d612e3ee150ad16239adb43a80bb4bce4d425a59942ccec40681",
+ "size": 14483073,
+ "released": "2026-12-11",
  "notes": {
-  "ko": "피아노 롤 위 띠에 8분음표 자리(연한 ▼)를 표시하고, 끌어서 원곡에 맞출 수 있게 했습니다. 마디 첫 박을 8분음표(반 박) 단위로 옮기는 버튼(◀ ▶)을 넣고, 노래가 있는 곡에서 마디 첫 박을 옮기면 멜로디·가사가 사라지던 문제와 분석 방식에 '컴퓨터 확인 중…'이 계속 나오던 문제를 고쳤습니다.",
-  "en": "The piano roll's top strip now shows eighth-note positions (light ▼) that you can drag to align with the original. Added buttons (◀ ▶) to shift the first beat of the measures by an eighth note (half a beat), and fixed melody and lyrics disappearing when shifting it in songs with vocals, and 'Checking this computer…' staying on in the analysis mode.",
-  "ja": "ピアノロール上部の帯に8分音符の位置（薄い▼）を表示し、ドラッグして原曲に合わせられるようにしました。小節の頭を8分音符（半拍）単位で動かすボタン（◀ ▶）を追加し、歌のある曲で小節の頭を動かすとメロディー・歌詞が消える問題と、解析方式に「パソコンを確認中…」が出たままになる問題を直しました。"
+  "ko": "피아노 롤 아래·오른쪽 막대 양 끝을 끌어 확대·축소할 수 있습니다(휠 없는 마우스용). 영어·일본어 화면의 피아노 롤 안내를 번역했습니다. Pianolead: 새 마디로 잘못 나뉜 늘어난 화음을 앞 마디 끝 늘임표로 접는 기능을 넣었습니다. 테스터판은 로그인할 때 컴퓨터 사양을 함께 보냅니다.",
+  "en": "Drag the ends of the piano roll's bottom/right scroll bars to zoom (for mice without a wheel). Translated the piano roll guidance in English and Japanese. Pianolead: added folding a held chord that was split into a new bar into a fermata at the end of the previous bar. The tester edition now sends this computer's specs at login.",
+  "ja": "ピアノロールの下・右のスクロールバーの両端をドラッグして拡大・縮小できるようにしました（ホイールのないマウス向け）。英語・日本語画面のピアノロールの案内を翻訳しました。Pianolead：新しい小節に分かれてしまった伸ばした和音を、前の小節の終わりのフェルマータにまとめる機能を追加しました。テスター版はログイン時にパソコンの仕様も送ります。"
  }
 }

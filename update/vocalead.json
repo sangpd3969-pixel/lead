@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.73.0",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.10-test8/LeadScore_Vocalead_update_0.73.0.zip",
- "sha256": "b30cad449d571c744702b9c2c6fbdd9e100262f0c9b43e20d8b868653b5dc5b6",
- "size": 26301661,
- "released": "2026-12-10",
+ "version": "0.74.0",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/v2026.12.11-test11/LeadScore_Vocalead_update_0.74.0.zip",
+ "sha256": "259d5dc7a3e2c0ed0e5ad82b3d0b5a6528b032ca4deb594ffc1007ec6f8b4cb9",
+ "size": 26309195,
+ "released": "2026-12-11",
  "notes": {
-  "ko": "분석 방식 고르기: 기본 분석·빠른 분석(그래픽카드 없는 컴퓨터용)과 이 컴퓨터 기준 예상 시간을 보여 줍니다(Vocalead). 분석이 끝나면 분석 기록(로그·걸린 시간·컴퓨터 사양)을 개발자에게 보냅니다. 새 버전은 '지금 업데이트'로 받습니다.",
-  "en": "Choose the analysis mode: standard or fast (for computers without a graphics card), with an estimated time for this computer (Vocalead). After each analysis, an analysis record (log, time taken, computer specs) is sent to the developer. New versions install with 'Update now'.",
-  "ja": "解析方式の選択：標準解析・高速解析（グラフィックカードのないパソコン向け）と、このパソコンでの予想時間を表示します（Vocalead）。解析が終わると解析記録（ログ・かかった時間・パソコンの仕様）を開発者に送ります。新しいバージョンは「今すぐ更新」で入れられます。"
+  "ko": "피아노 롤 아래·오른쪽 막대 양 끝을 끌어 확대·축소할 수 있습니다(휠 없는 마우스용). 영어·일본어 화면의 피아노 롤 안내를 번역했습니다. Pianolead: 새 마디로 잘못 나뉜 늘어난 화음을 앞 마디 끝 늘임표로 접는 기능을 넣었습니다. 테스터판은 로그인할 때 컴퓨터 사양을 함께 보냅니다.",
+  "en": "Drag the ends of the piano roll's bottom/right scroll bars to zoom (for mice without a wheel). Translated the piano roll guidance in English and Japanese. Pianolead: added folding a held chord that was split into a new bar into a fermata at the end of the previous bar. The tester edition now sends this computer's specs at login.",
+  "ja": "ピアノロールの下・右のスクロールバーの両端をドラッグして拡大・縮小できるようにしました（ホイールのないマウス向け）。英語・日本語画面のピアノロールの案内を翻訳しました。Pianolead：新しい小節に分かれてしまった伸ばした和音を、前の小節の終わりのフェルマータにまとめる機能を追加しました。テスター版はログイン時にパソコンの仕様も送ります。"
  }
 }
