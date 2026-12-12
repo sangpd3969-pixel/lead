@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.44.2",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test15/LeadScore_Pianolead_update_0.44.2.zip",
- "sha256": "eeccea5bbd99caf9ec4305c3e4fed595feac41b6b3c6eb9b9eab5d3796bf1cc4",
- "size": 14503161,
- "released": "2026-12-11",
+ "version": "0.44.3",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test16/LeadScore_Pianolead_update_0.44.3.zip",
+ "sha256": "ea4f9ed5a0e4d9c1ad3881f28973e7c8be7c05a4193f9388687df93e94f73633",
+ "size": 17173770,
+ "released": "2026-12-12",
  "notes": {
-  "ko": "마디 나누기가 노래 프레이즈와 곡 안 반복을 함께 보고, 중간에 갔다가 돌아오는 조바꿈도 찾습니다. 보컬 스템 칸을 없앴습니다(원곡에서 직접 분리하는 쪽이 더 정확). Vocalead 음원 입력 화면 좌우 균형을 맞췄습니다.",
-  "en": "Bar splitting now also uses sung phrases and repeated sections, and key changes that go and come back are detected. The vocal stem slot was removed (separating from the original was more accurate). Balanced the Vocalead input screen layout.",
-  "ja": "小節分けが歌のフレーズと曲中の繰り返しも見るようになり、途中で転調して戻る箇所も見つけます。ボーカルステム欄を削除しました（原曲から直接分離する方が正確）。Vocaleadの音源入力画面の左右バランスを整えました。"
+  "ko": "완성곡 26곡으로 학습한 멜로디 모델을 넣었습니다. 악보에서 음표·마디·코드·가사가 각각 쉽게 골라지고, 가사를 끌어 다른 음표로 옮길 수 있으며, 코드가 없는 곳에도 코드 줄을 클릭해 넣을 수 있습니다. 일본어 가사의 한자는 분석할 때 히라가나로 바꿔 음표에 맞춥니다. 마디 나누기·조바꿈 찾기 개선, 보컬 스템 칸 삭제.",
+  "en": "Includes a melody model trained on 26 finished scores. Notes, bars, chords and lyrics are each easier to select; drag a lyric onto another note; click the empty chord line to add a chord anywhere. Kanji in Japanese lyrics are converted to hiragana for analysis. Better bar splitting and key-change detection; vocal stem slot removed.",
+  "ja": "完成曲26曲で学習したメロディモデルを入れました。楽譜で音符・小節・コード・歌詞をそれぞれ選びやすくし、歌詞をドラッグして別の音符へ移せ、コードのない所もコード行をクリックして入力できます。日本語歌詞の漢字は分析時にひらがなへ変換して音符に合わせます。小節分け・転調検出の改善、ボーカルステム欄の削除。"
  }
 }
