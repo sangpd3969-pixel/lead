@@ -1,13 +1,13 @@
 {
  "app": "pianolead",
- "version": "0.44.3",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test16/LeadScore_Pianolead_update_0.44.3.zip",
- "sha256": "ea4f9ed5a0e4d9c1ad3881f28973e7c8be7c05a4193f9388687df93e94f73633",
- "size": 17173770,
- "released": "2026-12-12",
+ "version": "0.44.4",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test17/LeadScore_Pianolead_update_0.44.4.zip",
+ "sha256": "4b6ef3af82f560733d113f1dd3ddb5c67e175ae6b480859a2cfb3ede1b96eb1b",
+ "size": 17174803,
+ "released": "2026-12-18",
  "notes": {
-  "ko": "완성곡 26곡으로 학습한 멜로디 모델을 넣었습니다. 악보에서 음표·마디·코드·가사가 각각 쉽게 골라지고, 가사를 끌어 다른 음표로 옮길 수 있으며, 코드가 없는 곳에도 코드 줄을 클릭해 넣을 수 있습니다. 일본어 가사의 한자는 분석할 때 히라가나로 바꿔 음표에 맞춥니다. 마디 나누기·조바꿈 찾기 개선, 보컬 스템 칸 삭제.",
-  "en": "Includes a melody model trained on 26 finished scores. Notes, bars, chords and lyrics are each easier to select; drag a lyric onto another note; click the empty chord line to add a chord anywhere. Kanji in Japanese lyrics are converted to hiragana for analysis. Better bar splitting and key-change detection; vocal stem slot removed.",
-  "ja": "完成曲26曲で学習したメロディモデルを入れました。楽譜で音符・小節・コード・歌詞をそれぞれ選びやすくし、歌詞をドラッグして別の音符へ移せ、コードのない所もコード行をクリックして入力できます。日本語歌詞の漢字は分析時にひらがなへ変換して音符に合わせます。小節分け・転調検出の改善、ボーカルステム欄の削除。"
+  "ko": "Pianolead: 코드 이름을 조성에 맞게(B♭·G#·C#, 분수 코드 베이스 포함), 피아노곡 PDF 설정에서 작사·노래 칸 숨김. Vocalead: 분석 방식 설명을 쉬운 말로, 일본어 가사 한자 읽기 사전을 설치 때 함께 받음. PDF 설정 칸 너비 정리.",
+  "en": "Pianolead: chord names now follow the key (B♭, G#, C#, including slash-chord bass); lyricist/singer fields hidden in PDF settings for piano-only songs. Vocalead: plainer analysis-mode descriptions; the Japanese kanji reading dictionary is installed during setup. PDF settings field widths fixed.",
+  "ja": "Pianolead：コード名を調に合わせて表記（B♭・G#・C#、分数コードのベース音も）、ピアノ曲のPDF設定で作詞・歌の欄を非表示。Vocalead：解析方式の説明をわかりやすく、日本語歌詞の漢字読み辞書をインストール時に取得。PDF設定の欄幅を調整。"
  }
 }
