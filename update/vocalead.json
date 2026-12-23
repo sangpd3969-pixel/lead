@@ -1,13 +1,13 @@
 {
  "app": "vocalead",
- "version": "0.75.5",
- "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test17/LeadScore_Vocalead_update_0.75.5.zip",
- "sha256": "7a76640ee429632a41b70263a6212ca6002f905420eb69f173d07176c07f1ffe",
- "size": 29002223,
- "released": "2026-12-18",
+ "version": "0.75.7",
+ "url": "https://github.com/sangpd3969-pixel/lead/releases/download/test18/LeadScore_Vocalead_update_0.75.7.zip",
+ "sha256": "deaf680f58830ad58ea15fd292fe3ae5ac9e5453030a66d589a8fcf5e748c0ee",
+ "size": 29003717,
+ "released": "2026-12-23",
  "notes": {
-  "ko": "Pianolead: 코드 이름을 조성에 맞게(B♭·G#·C#, 분수 코드 베이스 포함), 피아노곡 PDF 설정에서 작사·노래 칸 숨김. Vocalead: 분석 방식 설명을 쉬운 말로, 일본어 가사 한자 읽기 사전을 설치 때 함께 받음. PDF 설정 칸 너비 정리.",
-  "en": "Pianolead: chord names now follow the key (B♭, G#, C#, including slash-chord bass); lyricist/singer fields hidden in PDF settings for piano-only songs. Vocalead: plainer analysis-mode descriptions; the Japanese kanji reading dictionary is installed during setup. PDF settings field widths fixed.",
-  "ja": "Pianolead：コード名を調に合わせて表記（B♭・G#・C#、分数コードのベース音も）、ピアノ曲のPDF設定で作詞・歌の欄を非表示。Vocalead：解析方式の説明をわかりやすく、日本語歌詞の漢字読み辞書をインストール時に取得。PDF設定の欄幅を調整。"
+  "ko": "Vocalead: M4A·AAC·OPUS·WMA 등 휴대폰·스트리밍 형식 음원도 넣을 수 있게(넣을 때 WAV로 바꿈), 파일을 못 넣었을 때 '넣었습니다'가 잘못 뜨던 문제 수정, 악보뷰에서 고친 곡은 PDF도 고친 악보로 인쇄(중간 조바꿈이 PDF에서 다른 마디에 찍히던 문제 수정).",
+  "en": "Vocalead: audio such as M4A, AAC, OPUS and WMA can now be added (converted to WAV on import); fixed 'added' showing when a file was rejected; edited songs now print the edited score in PDF (fixes key changes landing on the wrong bar).",
+  "ja": "Vocalead：M4A・AAC・OPUS・WMAなどの音源も追加可能に（追加時にWAVへ変換）、追加できなかったのに「追加しました」と出る問題を修正、楽譜ビューで修正した曲はPDFも修正後の楽譜で印刷（途中の転調がPDFで別の小節に付く問題を修正）。"
  }
 }
